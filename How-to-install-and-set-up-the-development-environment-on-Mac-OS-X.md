@@ -40,9 +40,9 @@ Click the "Fork" icon on the top right corner of the page and copy sosic/registr
 The same steps are applied to copy the customers' data; i.e. registries-data-szh and so forth.
 On each of your forked repository page, you will see "HTTPS clone URL" on the right. Copy this URL.
 
-* Core repository https://github.com/sosik/registries
-* SVF repository  https://github.com/sosik/registries-data-svf
-* SZH repository  https://github.com/sosik/registries-data-szh
+* Core repository https://github.com/membery/engine
+* SVF repository  https://github.com/membery/data-svf
+* SZH repository  https://github.com/membery/data-szh
 
 - Cloning the repositories to your local disk.
 Now return to the terminal and set up your work space. Typically, you can create a folder such as "development" below your default root folder. cd to the development folder and type "git clone " followed by the URL copied from the repository page; i.e. Command + v if you have copied from the previous page.
